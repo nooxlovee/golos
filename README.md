@@ -73,7 +73,7 @@ Golos — веб-сайт школы ораторского мастерства
 - `resources/views/pages` — Blade-шаблоны  
 - `public/` — публичные ресурсы  
 
-## 📸 Скриншоты
+## Скриншоты
 ![Регистрация](screenshots/register.png)
 ![Каталог](screenshots/catalog.png)
 ![Админ панель](screenshots/admin.png)
